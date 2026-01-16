@@ -1,4 +1,32 @@
-﻿A projekt célja a Spotify Top 50 listáján szereplő zenék statisztikai elemzése és sikerességük előrejelzése különböző zenei jellemzők alapján.
+# Spotify Top 50 – Data Science Project
+
+## Overview
+This project analyzes songs from the Spotify Global Top 50 chart to explore musical features and predict song success based on audio characteristics. The goal was to apply exploratory data analysis and machine learning techniques to understand which features correlate with popularity and top rankings.
+
+## Methods & Tools
+- Python (pandas, NumPy)
+- Data visualization: Matplotlib, Seaborn
+- Exploratory Data Analysis (EDA)
+- Machine Learning models:
+  - Logistic Regression
+  - Random Forest Classifier
+- Model evaluation using classification metrics
+
+## Key Highlights
+- Performed data cleaning and preprocessing on a real-world dataset
+- Explored correlations between musical features and popularity
+- Designed custom ranking logic per country to avoid popularity bias
+- Built and evaluated predictive models to identify top-ranked tracks
+
+## Demo Video
+A short 4-minute video walkthrough (`20250414_204301.mp4`) is included in this repository, where I explain:
+- how the project was built
+- why specific modeling decisions were made
+- what insights were gained
+
+---
+
+A projekt célja a Spotify Top 50 listáján szereplő zenék statisztikai elemzése és sikerességük előrejelzése különböző zenei jellemzők alapján.
 Alkalmazott módszerek:
 1. Adattisztítás és előfeldolgozás:
   • Az adathalmazt .csv formátumban olvastuk be a pandas könyvtár segítségével.
